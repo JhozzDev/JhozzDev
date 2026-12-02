@@ -1,50 +1,68 @@
-<!-- Profile README for github.com/JhozzDev -->
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=jhozzdev"><img src="https://www.gitskins.com/api/section/hero?username=jhozzdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167030296%3Fu%3D4082232669bfcdc3458270039ff32f1e9e36d96f%26v%3D4" alt="jhozzdev hero visual" /></a>
+</p>
 
-<div align="center">
+<p align="center"><b>Cristian J. Hiciano</b> · Frontend or full-stack engineer<br/><sub>Electronics Engineer in progress | Automation - Biomedical Systems - AI - C#</sub></p>
 
-# Hi, I'm Cristian Jhossander Hiciano 👋
+<p align="center"><a href="https://github.com/jhozzdev">GitHub</a> · <a href="https://leetcode.com/u/jhozzdev/">Website</a></p>
 
-### Junior .NET Developer · C# · ASP.NET Core · SQL
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=9B5DE5&center=true&vCenter=true&width=650&lines=Building+backend+applications+with+.NET;Designing+APIs+and+working+with+relational+databases;Connecting+software%2C+electronics%2C+and+applied+AI)](https://git.io/typing-svg)
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=jhozzdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167030296%3Fu%3D4082232669bfcdc3458270039ff32f1e9e36d96f%26v%3D4" alt="jhozzdev projects visual" />
+</p>
 
-📍 Dominican Republic · 🎓 Electronic Engineering student at Universidad Dominicana O&M
+- [Detector-Engine](https://github.com/JhozzDev/Detector-Engine) · ★ 1 — Detector de comportamiento inusual en sistemas con modelo ML(Isolation Forest) y dashboard en Stream
+- [AreasFigurasPractica](https://github.com/JhozzDev/AreasFigurasPractica) · ★ 1 — Practica para encontrar areas de figuras, curso tecnico .NET
+- [International-RadioInc](https://github.com/JhozzDev/International-RadioInc) · ★ 1 — Acquisicion de lenguajes con radios alrededor del mundo. 
+- [InventarySales_API](https://github.com/JhozzDev/InventarySales_API) · ★ 0 — API de Inventario con 7+ Endpoints protegidos con JWT y Documentada con Swagger/OpenApi. 
+- [Proyeccion_2050](https://github.com/JhozzDev/Proyeccion_2050) · ★ 0 — Proyeccion de la sociedad Dominicana para 2050 con el DataSet de la oficiona nacional de estadistica
+- [Sistema-Prediccion-de-Abandono](https://github.com/JhozzDev/Sistema-Prediccion-de-Abandono) · ★ 0 — Clasificacion MultiClase con Modelo ML .NET y Dataset de Kaggle &quot;CustomersChurns&quot; para predecir ries
 
-</div>
+</details>
 
----
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=jhozzdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167030296%3Fu%3D4082232669bfcdc3458270039ff32f1e9e36d96f%26v%3D4" alt="jhozzdev stack visual" />
+</p>
 
-## 🛠️ Technologies
+</details>
 
-<div align="center">
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<b>11</b> public repositories, <b>3</b> stars, <b>250</b> contributions in the last year, a longest streak of <b>7</b> days and <b>38</b> followers.
 
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=jhozzdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167030296%3Fu%3D4082232669bfcdc3458270039ff32f1e9e36d96f%26v%3D4" alt="jhozzdev stats visual" />
+</p>
 
-**Also working with or exploring:** Blazor, Entity Framework Core, xUnit, PostgreSQL, FastAPI, pandas, scikit-learn, and Streamlit.
+</details>
 
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=jhozzdev&theme=neon" alt="jhozzdev contribution activity" />
+</p>
 
-## 🎯 Current Focus
+</details>
 
-- Building reliable REST APIs with ASP.NET Core
-- Improving SQL and relational database design
-- Writing meaningful unit and integration tests
-- Applying clear separation of responsibilities and maintainable architecture
-- Making projects easier to install, run, and evaluate through better documentation
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
 
-## 🤝 Connect
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=jhozzdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167030296%3Fu%3D4082232669bfcdc3458270039ff32f1e9e36d96f%26v%3D4" alt="jhozzdev social visual" />
+</p>
 
-- **GitHub:** [@JhozzDev](https://github.com/JhozzDev)
-- **Email:** [Jhossanderhiciano@gmail.com](mailto:Jhossanderhiciano@gmail.com)
+</details>
 
----
-
+<p align="center"><sub>Cristian J. Hiciano · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=jhozzdev">GitSkins</a></sub></p>

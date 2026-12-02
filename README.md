@@ -2,14 +2,6 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=jhozzdev"><img src="https://www.gitskins.com/api/section/hero?username=jhozzdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167030296%3Fu%3D4082232669bfcdc3458270039ff32f1e9e36d96f%26v%3D4" alt="jhozzdev hero visual" /></a>
 </p>
 
-<p align="center"><b>Cristian J. Hiciano</b> · Frontend or full-stack engineer<br/><sub>Electronics Engineer in progress | Automation - Biomedical Systems - AI - C#</sub></p>
-
-<p align="center"><a href="https://github.com/jhozzdev">GitHub</a> · <a href="https://leetcode.com/u/jhozzdev/">Website</a></p>
-
-<details open>
-<summary><b>📌 Top projects</b></summary>
-<br/>
-
 <p align="center">
   <img src="https://www.gitskins.com/api/section/projects?username=jhozzdev&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167030296%3Fu%3D4082232669bfcdc3458270039ff32f1e9e36d96f%26v%3D4" alt="jhozzdev projects visual" />
 </p>
@@ -21,4 +13,4 @@
 - [Proyeccion_2050](https://github.com/JhozzDev/Proyeccion_2050) · ★ 0 — Proyeccion de la sociedad Dominicana para 2050 con el DataSet de la oficiona nacional de estadistica
 - [Sistema-Prediccion-de-Abandono](https://github.com/JhozzDev/Sistema-Prediccion-de-Abandono) · ★ 0 — Clasificacion MultiClase con Modelo ML .NET y Dataset de Kaggle &quot;CustomersChurns&quot; para predecir ries
 
-</details>
+
